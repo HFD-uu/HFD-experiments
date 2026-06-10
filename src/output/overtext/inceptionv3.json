@@ -1,0 +1,102 @@
+[
+  {
+    "level": "level_1",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 69.40583530838383,
+      "ed": 5.605838836132409,
+      "fd_inf": 70.59798463537544
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 71.43425926847787,
+      "ed": 5.7541559347114974,
+      "fd_inf": 72.43962390277181
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 70.46766789081126,
+      "ed": 5.674787935915811,
+      "fd_inf": 71.38229426817436
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 69.08751449957443,
+      "ed": 5.566487741566453,
+      "fd_inf": 69.99841194095812
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 68.76062187431344,
+      "ed": 5.529831548275641,
+      "fd_inf": 69.66825427502076
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 69.6622556687185,
+      "ed": 5.575316523520316,
+      "fd_inf": 70.60166439326233
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 71.58341244257352,
+      "ed": 5.683984224465513,
+      "fd_inf": 72.58050614122767
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 74.090921685917,
+      "ed": 5.824125259400474,
+      "fd_inf": 75.14390614138394
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 76.47559838763966,
+      "ed": 5.951301675069363,
+      "fd_inf": 77.54153410246415
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 77.87223630224003,
+      "ed": 6.027527203925329,
+      "fd_inf": 78.9779899731325
+    }
+  }
+]

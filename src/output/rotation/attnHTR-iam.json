@@ -1,0 +1,202 @@
+[
+  {
+    "level": "level_1",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.005108809440054873,
+      "ed": 0.04380022886957327,
+      "fd_inf": 0.004028212198209229
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.0379898105010561,
+      "ed": 0.07345726735437817,
+      "fd_inf": 0.01782288726370225
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.019000893103133354,
+      "ed": 0.09326317029390778,
+      "fd_inf": 0.016722389582922294
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.09792670543105686,
+      "ed": 0.15034498063696308,
+      "fd_inf": 0.06326765482794718
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.048900245770114203,
+      "ed": 0.15465695179668115,
+      "fd_inf": 0.044810741636826655
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.2189609358305873,
+      "ed": 0.27525236880168463,
+      "fd_inf": 0.16903577964723987
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.10549848150024577,
+      "ed": 0.2307251480360008,
+      "fd_inf": 0.09886071342108478
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.4755231674702216,
+      "ed": 0.47212002907514206,
+      "fd_inf": 0.40811031536195147
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.200577419523011,
+      "ed": 0.3216782697820611,
+      "fd_inf": 0.18959931639469765
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.9532217197063204,
+      "ed": 0.7317008696200508,
+      "fd_inf": 0.8623987202284724
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.3444916692787232,
+      "ed": 0.42761278202459074,
+      "fd_inf": 0.3302837217311132
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 1.6850939197313046,
+      "ed": 1.0200584277437303,
+      "fd_inf": 1.574593955433174
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.5470970771449633,
+      "ed": 0.547522948877775,
+      "fd_inf": 0.5306508338388118
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 2.7047695092282957,
+      "ed": 1.325583395293576,
+      "fd_inf": 2.5810453613136812
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.8102349317560384,
+      "ed": 0.674861614988151,
+      "fd_inf": 0.7934178978528742
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 4.051622291911523,
+      "ed": 1.6358080146050726,
+      "fd_inf": 3.92211503901249
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.1384404967463544,
+      "ed": 0.8083694201075007,
+      "fd_inf": 1.114597720680131
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 5.766414811370801,
+      "ed": 1.951489700974048,
+      "fd_inf": 5.6043222381461195
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "attnHTR-iam",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.524662356711195,
+      "ed": 0.942206987490267,
+      "fd_inf": 1.4959702667446964
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "attnHTR-iam",
+    "pooling": "max",
+    "metrics": {
+      "fd": 7.822029113743188,
+      "ed": 2.25387069243447,
+      "fd_inf": 7.640990456489025
+    }
+  }
+]

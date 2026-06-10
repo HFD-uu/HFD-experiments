@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+augraphy-cache/
+.venv/
+data/degraded_SaintGall
+data/gen/.font_cache/
+src/features/model-weights/

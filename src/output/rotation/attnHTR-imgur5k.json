@@ -1,0 +1,202 @@
+[
+  {
+    "level": "level_1",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.006519107249011391,
+      "ed": 0.04531961718228419,
+      "fd_inf": 0.004256849464752346
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.05350668400159364,
+      "ed": 0.08194649847607821,
+      "fd_inf": 0.020601201167089887
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.029058054566000635,
+      "ed": 0.10508864593804858,
+      "fd_inf": 0.024468745004304102
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.1826719144421176,
+      "ed": 0.23136884440616282,
+      "fd_inf": 0.12108585439759394
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.0872453121298351,
+      "ed": 0.18677622242550077,
+      "fd_inf": 0.0780902480887704
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 0.5652748211961907,
+      "ed": 0.5015785200953115,
+      "fd_inf": 0.46024445836568373
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.19785733815227147,
+      "ed": 0.2876377337733528,
+      "fd_inf": 0.18578662026632461
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 1.419771798063767,
+      "ed": 0.8796946568764181,
+      "fd_inf": 1.2678929896217122
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.3666816465199414,
+      "ed": 0.4003301596715492,
+      "fd_inf": 0.35197721711131424
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 2.8230826500110027,
+      "ed": 1.3226141266123168,
+      "fd_inf": 2.65901651227172
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.6065731139586816,
+      "ed": 0.5236555613860493,
+      "fd_inf": 0.5907618536695641
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 4.8252831495342186,
+      "ed": 1.8038633264912771,
+      "fd_inf": 4.65208501686989
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.9186213973243547,
+      "ed": 0.6518700564040701,
+      "fd_inf": 0.9055702216998628
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 7.401890131954765,
+      "ed": 2.288441419675485,
+      "fd_inf": 7.225684264198402
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.2990430845583134,
+      "ed": 0.7751027005295821,
+      "fd_inf": 1.2837353308240183
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 10.599221734108863,
+      "ed": 2.7585519238656913,
+      "fd_inf": 10.379489667494305
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.753031902110826,
+      "ed": 0.8908071233851913,
+      "fd_inf": 1.731767421744071
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 14.358530786784407,
+      "ed": 3.191442155724372,
+      "fd_inf": 14.074572433306354
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 2.2724275260746056,
+      "ed": 0.9969923443858878,
+      "fd_inf": 2.2500320761615478
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "attnHTR-imgur5k",
+    "pooling": "max",
+    "metrics": {
+      "fd": 18.61511728889497,
+      "ed": 3.5685719772785256,
+      "fd_inf": 18.303576648293433
+    }
+  }
+]

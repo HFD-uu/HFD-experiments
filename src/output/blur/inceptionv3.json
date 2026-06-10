@@ -1,0 +1,102 @@
+[
+  {
+    "level": "level_1",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 9.031466241656972,
+      "ed": 2.087989567649234,
+      "fd_inf": 8.981202463918132
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 44.13261438423969,
+      "ed": 4.698679842576727,
+      "fd_inf": 44.490298608994316
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 63.44369707475309,
+      "ed": 5.7360769969989365,
+      "fd_inf": 64.11874613842618
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 78.40412658350951,
+      "ed": 6.421457900604811,
+      "fd_inf": 79.22377495427348
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 89.66837651257586,
+      "ed": 6.889213015975913,
+      "fd_inf": 90.36401455720106
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 101.47158331551836,
+      "ed": 7.430579422521679,
+      "fd_inf": 101.96927626946385
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 118.3684538624333,
+      "ed": 8.238718338025686,
+      "fd_inf": 118.32699557868246
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 143.47005193217973,
+      "ed": 9.26054669955733,
+      "fd_inf": 142.3805855424127
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 168.19096769639114,
+      "ed": 10.08229057951114,
+      "fd_inf": 166.57983873971776
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "inceptionv3",
+    "pooling": "flat",
+    "metrics": {
+      "fd": 182.9687108720705,
+      "ed": 10.529679602313431,
+      "fd_inf": 181.53356308633178
+    }
+  }
+]

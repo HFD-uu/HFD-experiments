@@ -1,0 +1,302 @@
+[
+  {
+    "level": "level_1",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 0.5028450496394612,
+      "ed": 0.5376840169704888,
+      "fd_inf": 0.45503689902309896
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 4.313043836291655,
+      "ed": 0.7527070564127999,
+      "fd_inf": 1.4474403609671969
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.02971343549809946,
+      "ed": 0.12773796884730132,
+      "fd_inf": 0.026669998295162114
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.1070867812438152,
+      "ed": 0.7573835421083103,
+      "fd_inf": 1.0381499618979304
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 7.017973787041001,
+      "ed": 1.1847297255822538,
+      "fd_inf": 3.789923061391687
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.07533177125887569,
+      "ed": 0.19618859323098545,
+      "fd_inf": 0.07129616826851017
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 2.1130457663502895,
+      "ed": 1.0582345993325362,
+      "fd_inf": 2.0287429386581346
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 11.1738138200038,
+      "ed": 1.753620499601639,
+      "fd_inf": 7.747334161877046
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.14963334769463654,
+      "ed": 0.28052400586922677,
+      "fd_inf": 0.14417057606447795
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 3.540402507900655,
+      "ed": 1.403461928480103,
+      "fd_inf": 3.4433073383328607
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 16.84586915818798,
+      "ed": 2.381127870510616,
+      "fd_inf": 13.265618566805411
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.251108002392906,
+      "ed": 0.3730645653742129,
+      "fd_inf": 0.24438832286260015
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 5.413842394979415,
+      "ed": 1.7750767765574444,
+      "fd_inf": 5.289487628464289
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 24.339129108451942,
+      "ed": 3.053662091318821,
+      "fd_inf": 20.648201710520144
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.37827440887547104,
+      "ed": 0.47065669518635045,
+      "fd_inf": 0.3696249147947991
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 7.69406760328112,
+      "ed": 2.1527389197743143,
+      "fd_inf": 7.543303270159889
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 33.60189303062805,
+      "ed": 3.7564791202000785,
+      "fd_inf": 29.7704959676257
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.528860863403771,
+      "ed": 0.5710625946920955,
+      "fd_inf": 0.5174167579635182
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 10.276532324282115,
+      "ed": 2.520938686704787,
+      "fd_inf": 10.083997814241389
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 44.10803616140353,
+      "ed": 4.460269311984673,
+      "fd_inf": 40.1625795319868
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.6992465855141718,
+      "ed": 0.6701025608779132,
+      "fd_inf": 0.6831611523116236
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 13.024059300155969,
+      "ed": 2.8752617853462423,
+      "fd_inf": 12.82939999303849
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 55.10171051597382,
+      "ed": 5.146619754057257,
+      "fd_inf": 51.161950462765
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.8798655633435224,
+      "ed": 0.7665285977627124,
+      "fd_inf": 0.8627633426480926
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 15.889466203732148,
+      "ed": 3.2203137867179112,
+      "fd_inf": 15.666456421057028
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 66.13287405583702,
+      "ed": 5.810729100321143,
+      "fd_inf": 62.17788691956263
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 1.0672366915848537,
+      "ed": 0.8594327252347452,
+      "fd_inf": 1.0492828483123737
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-riksarkivet",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 18.807218522050064,
+      "ed": 3.5475743307189336,
+      "fd_inf": 18.551247099749887
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-riksarkivet",
+    "pooling": "max",
+    "metrics": {
+      "fd": 76.91179784140306,
+      "ed": 6.441854405194991,
+      "fd_inf": 72.79045832282104
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-riksarkivet",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 1.2570349084989332,
+      "ed": 0.9474340511545856,
+      "fd_inf": 1.2366772108439184
+    }
+  }
+]

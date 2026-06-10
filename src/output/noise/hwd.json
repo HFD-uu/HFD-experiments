@@ -1,0 +1,82 @@
+[
+  {
+    "level": "level_1",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 3.3583597402738845
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.378788080269467
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.588843554084871
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.702864616157469
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.778160652141854
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.798437591985379
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.778417394179689
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.813411841690456
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.841160893726763
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "hwd",
+    "pooling": "flat",
+    "metrics": {
+      "ed": 4.890644230262222
+    }
+  }
+]

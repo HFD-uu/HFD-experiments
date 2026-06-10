@@ -1,0 +1,302 @@
+[
+  {
+    "level": "level_1",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.7046147348408098,
+      "ed": 0.9216732662354629,
+      "fd_inf": 1.7180721480071812
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 12.37343213135469,
+      "ed": 2.2822927498588985,
+      "fd_inf": 11.825143580764909
+    }
+  },
+  {
+    "level": "level_1",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.4357276478708254,
+      "ed": 0.5535359344385427,
+      "fd_inf": 0.43713739192487644
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 1.5694261294232312,
+      "ed": 0.8836589885785302,
+      "fd_inf": 1.5759307988225872
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 10.706137663572491,
+      "ed": 2.048986409499037,
+      "fd_inf": 10.040187873265213
+    }
+  },
+  {
+    "level": "level_2",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.43736436053303285,
+      "ed": 0.5642934136217508,
+      "fd_inf": 0.4385324907204182
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 2.5608344469150808,
+      "ed": 1.1876276506537486,
+      "fd_inf": 2.563083140265722
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 14.923281591863784,
+      "ed": 2.512426385289693,
+      "fd_inf": 14.090600580082565
+    }
+  },
+  {
+    "level": "level_3",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 0.6652227473653505,
+      "ed": 0.7010045242383048,
+      "fd_inf": 0.6673066297746486
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 5.3109402072184615,
+      "ed": 1.8100446413108482,
+      "fd_inf": 5.30866999166066
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 27.562222829514738,
+      "ed": 3.698832419678693,
+      "fd_inf": 26.679985813674634
+    }
+  },
+  {
+    "level": "level_4",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 1.0264713323875174,
+      "ed": 0.8794561383641054,
+      "fd_inf": 1.029794187456411
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 9.488911297774816,
+      "ed": 2.5260386559044306,
+      "fd_inf": 9.504740554739383
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 43.82928448923239,
+      "ed": 4.955369305279145,
+      "fd_inf": 43.07588771319506
+    }
+  },
+  {
+    "level": "level_5",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 1.4316762569466381,
+      "ed": 1.045775863018998,
+      "fd_inf": 1.4369951926395725
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 14.775541213094659,
+      "ed": 3.2526025824069076,
+      "fd_inf": 14.815342365759527
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 61.71424246250413,
+      "ed": 6.128496820284029,
+      "fd_inf": 61.094818760895485
+    }
+  },
+  {
+    "level": "level_6",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 1.7945566189014528,
+      "ed": 1.1773137868201318,
+      "fd_inf": 1.8021991486979965
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 20.928301485149294,
+      "ed": 3.961663421356639,
+      "fd_inf": 20.98703458754288
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 80.62817367300875,
+      "ed": 7.257473247653685,
+      "fd_inf": 80.15676957204433
+    }
+  },
+  {
+    "level": "level_7",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 2.1993523642912547,
+      "ed": 1.3149305480701683,
+      "fd_inf": 2.2071165154826278
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 29.23897480226047,
+      "ed": 4.770210579083453,
+      "fd_inf": 29.294647748740793
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 102.57577606721227,
+      "ed": 8.432881863705258,
+      "fd_inf": 102.18266359619562
+    }
+  },
+  {
+    "level": "level_8",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 2.718272179712603,
+      "ed": 1.4764913949133034,
+      "fd_inf": 2.7236626160031583
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 39.158585798444136,
+      "ed": 5.579475377615046,
+      "fd_inf": 39.14517523690599
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 129.91270485474578,
+      "ed": 9.747300399202215,
+      "fd_inf": 129.3309620031958
+    }
+  },
+  {
+    "level": "level_9",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 3.4399640384112873,
+      "ed": 1.6737280444319704,
+      "fd_inf": 3.4412520051499005
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-base",
+    "pooling": "mean",
+    "metrics": {
+      "fd": 48.13075409836489,
+      "ed": 6.217323802745412,
+      "fd_inf": 48.04352899395024
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-base",
+    "pooling": "max",
+    "metrics": {
+      "fd": 155.64775503489403,
+      "ed": 10.869331029608736,
+      "fd_inf": 154.99196681915527
+    }
+  },
+  {
+    "level": "level_10",
+    "backend": "trocr-base",
+    "pooling": "cls",
+    "metrics": {
+      "fd": 4.214458675152998,
+      "ed": 1.8658407044565675,
+      "fd_inf": 4.212195416864529
+    }
+  }
+]
